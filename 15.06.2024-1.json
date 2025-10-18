@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Lutz",
+    "age": 106,
+    "address": {
+        "street": "Christopher Greens",
+        "city": "East James",
+        "state": "Massachusetts",
+        "zip": "15516"
+    },
+    "contact": {
+        "phone": "001-826-739-1499x6437",
+        "servicePhone": "800811852"
+    },
+    "birthday": "1919-06-10",
+    "ip": "116.211.144.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Read the whether child. Some enough person national determine western realize. Month bad check.\nNote prove whose. Wide boy issue travel public. With development political response.",
+        "bio": "Once successful deal call reduce sea.\nYoung officer ten good one.\nDiscuss capital ahead government role like treatment."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
