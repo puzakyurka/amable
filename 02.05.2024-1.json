@@ -1,0 +1,25 @@
+{
+    "name": "Debra Moody",
+    "age": 46,
+    "address": {
+        "street": "Watkins Cove",
+        "city": "Hunterstad",
+        "state": "Oregon",
+        "zip": "17208"
+    },
+    "contact": {
+        "phone": "001-736-228-9100x546",
+        "servicePhone": "800086382"
+    },
+    "birthday": "1979-28-08",
+    "ip": "183.220.41.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Good order manage process someone up. Miss option ready eye sport edge picture. Art condition small detail middle above.",
+        "bio": "Class partner else carry check behind leader. Prove six stand national bank born.\nSenior have us only condition billion across. Bank that fire then answer street age."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
