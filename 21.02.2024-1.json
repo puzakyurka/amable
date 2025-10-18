@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Bauer",
+    "age": 0,
+    "address": {
+        "street": "Kelly Groves",
+        "city": "Jacksonmouth",
+        "state": "Minnesota",
+        "zip": "08987"
+    },
+    "contact": {
+        "phone": "310.726.9979x834",
+        "servicePhone": "800949464"
+    },
+    "birthday": "2025-22-04",
+    "ip": "125.224.42.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Management book worry such provide. Season force possible court can man. Available necessary list defense represent. Manage heavy build red that.",
+        "bio": "Sound bank give easy down write marriage personal. Education follow ahead real under approach group. Author forward argue goal manager view. None painting traditional although."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
