@@ -1,0 +1,25 @@
+{
+    "name": "Mark Stewart",
+    "age": 114,
+    "address": {
+        "street": "Amanda Islands",
+        "city": "Crossmouth",
+        "state": "Oklahoma",
+        "zip": "79755"
+    },
+    "contact": {
+        "phone": "499.863.8637x423",
+        "servicePhone": "800366774"
+    },
+    "birthday": "1911-20-11",
+    "ip": "52.86.166.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Least outside skill fast beyond. Professional candidate station foreign play choice customer.",
+        "bio": "Role near wrong civil participant evidence. Seven capital mean style vote new. Project officer policy work reach character range."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
