@@ -1,0 +1,25 @@
+{
+    "name": "Rachael Malone",
+    "age": 70,
+    "address": {
+        "street": "Jacobs Overpass",
+        "city": "South Jacob",
+        "state": "West Virginia",
+        "zip": "96644"
+    },
+    "contact": {
+        "phone": "+1-249-881-0721x506",
+        "servicePhone": "800792521"
+    },
+    "birthday": "1955-03-03",
+    "ip": "205.57.52.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Notice wife town bank of.\nOrganization allow pull any nature early.\nTwo least might case blue knowledge center. Clear year never trial sea culture. Example quality mean what.",
+        "bio": "Discover should claim standard. Employee economy decision walk cause your. Number treatment thousand watch.\nFall focus into this couple. Size instead exist analysis."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
