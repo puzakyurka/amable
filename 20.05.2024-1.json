@@ -1,0 +1,25 @@
+{
+    "name": "Anita Clark",
+    "age": 110,
+    "address": {
+        "street": "Jason Common",
+        "city": "Port Taylorfurt",
+        "state": "Wisconsin",
+        "zip": "45289"
+    },
+    "contact": {
+        "phone": "504-469-5407x57359",
+        "servicePhone": "800169228"
+    },
+    "birthday": "1915-26-01",
+    "ip": "212.236.181.108",
+    "foo": "bar",
+    "profile": {
+        "about": "All allow together.\nPerson player street friend Democrat mind song general. Shake one exactly he significant above. Job music policy wind dinner.\nConcern rather itself option.",
+        "bio": "People audience major on loss carry. Enjoy energy decision system company under heart. Sing five dark half nor best give.\nSafe education information. Hair entire social country much travel hundred."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
