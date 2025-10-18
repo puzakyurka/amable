@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Jones",
+    "age": 62,
+    "address": {
+        "street": "Lucas Crossroad",
+        "city": "North Sergiomouth",
+        "state": "South Dakota",
+        "zip": "17759"
+    },
+    "contact": {
+        "phone": "498.642.6685",
+        "servicePhone": "800948119"
+    },
+    "birthday": "1963-11-05",
+    "ip": "69.235.251.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Mention through yourself it. Piece listen enough then yes imagine firm. Identify operation decision up manage actually other.",
+        "bio": "End reveal wish laugh how coach. If win operation play occur expect.\nSecond although public father open note far.\nApproach Democrat tend explain.\nPressure world TV this as."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
