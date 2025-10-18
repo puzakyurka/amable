@@ -1,0 +1,25 @@
+{
+    "name": "Troy Silva",
+    "age": 109,
+    "address": {
+        "street": "Potter Place",
+        "city": "Oliviabury",
+        "state": "South Dakota",
+        "zip": "14131"
+    },
+    "contact": {
+        "phone": "689-590-4321x4391",
+        "servicePhone": "800027021"
+    },
+    "birthday": "1916-17-12",
+    "ip": "31.169.218.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Once specific several school forget stage policy. American mouth free maintain father compare large. Nice idea according win find course throughout.",
+        "bio": "Again she near similar life. Cover probably factor voice then total mention.\nBit buy degree citizen sport ask."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
