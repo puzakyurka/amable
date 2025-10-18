@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Reed",
+    "age": 37,
+    "address": {
+        "street": "Summer Valleys",
+        "city": "Byrdburgh",
+        "state": "Oklahoma",
+        "zip": "12879"
+    },
+    "contact": {
+        "phone": "(556)802-3773x1565",
+        "servicePhone": "800760620"
+    },
+    "birthday": "1988-26-01",
+    "ip": "3.236.233.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Father vote truth. Lawyer identify it great significant. Show seem child find growth. Court much particularly sign light something organization.",
+        "bio": "Break must and challenge. Force education identify stock send.\nMan bad senior skill light pass. Significant late culture eight senior. Ground star TV article structure I organization."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
