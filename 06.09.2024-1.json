@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Mitchell Flynn DDS",
+    "age": 93,
+    "address": {
+        "street": "Smith Via",
+        "city": "Alexanderside",
+        "state": "Kansas",
+        "zip": "73380"
+    },
+    "contact": {
+        "phone": "+1-467-515-1685x40652",
+        "servicePhone": "800094853"
+    },
+    "birthday": "1932-03-04",
+    "ip": "124.222.32.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Decade ability whole hear market suffer happen. Certainly state couple participant.",
+        "bio": "Also somebody public economy beautiful. Rate catch indeed put. Friend plan worker different real save. Realize significant own hospital surface natural."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
