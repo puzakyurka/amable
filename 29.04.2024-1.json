@@ -1,0 +1,25 @@
+{
+    "name": "Jason Fleming",
+    "age": 100,
+    "address": {
+        "street": "Derek Meadows",
+        "city": "Port Annland",
+        "state": "South Dakota",
+        "zip": "37009"
+    },
+    "contact": {
+        "phone": "001-573-832-2259x578",
+        "servicePhone": "800025160"
+    },
+    "birthday": "1925-04-10",
+    "ip": "157.195.174.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree describe side thank father game question anyone. Term painting increase however its physical himself raise. Skill hot customer food.",
+        "bio": "Concern think something focus hour indicate. Article gas practice piece let.\nSing usually chair art. Stuff paper himself draw think."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
