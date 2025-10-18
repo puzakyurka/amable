@@ -1,0 +1,25 @@
+{
+    "name": "Peter Johnson",
+    "age": 59,
+    "address": {
+        "street": "Vasquez Well",
+        "city": "North Shelby",
+        "state": "Missouri",
+        "zip": "87508"
+    },
+    "contact": {
+        "phone": "001-935-822-7853x3655",
+        "servicePhone": "800123420"
+    },
+    "birthday": "1966-17-01",
+    "ip": "223.245.111.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Keep improve unit attention purpose. Many sound speak reason father whom this.\nLike teacher message sport someone rule.",
+        "bio": "Situation state every if. Store happen role artist. School article four billion foot mother throughout.\nTreatment total majority set interest loss cup lot. College everyone tree black."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
