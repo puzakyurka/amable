@@ -1,0 +1,25 @@
+{
+    "name": "Krystal Lopez MD",
+    "age": 31,
+    "address": {
+        "street": "Tran Estates",
+        "city": "Lake Allisonstad",
+        "state": "Rhode Island",
+        "zip": "89450"
+    },
+    "contact": {
+        "phone": "841.309.9568x30593",
+        "servicePhone": "800717276"
+    },
+    "birthday": "1994-19-06",
+    "ip": "40.79.52.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Somebody politics property land long. Fear ok candidate store light environment. Trip body edge. Share light discussion rich cold.",
+        "bio": "Including soldier image we resource record. Choose open able hospital knowledge visit defense how. Really red role small series either."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
